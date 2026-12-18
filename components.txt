@@ -1,16 +1,23 @@
+SMART BIOGAS MONITORING AND ALERT SYSTEM
 
-PROJECT: Smart Biogas Monitoring and Alert System
-
-Components Used:
-
+Hardware Components:
 1. Arduino UNO
-2. Gas Sensor
-3. 2 LEDs
-4. 270 Ohm Resistors
-5. Breadboard
-6. USB Cable
+2. Gas Sensor (MQ-series)
+3. Red LED
+4. Green LED
+5. 270 Ohm Resistors
+6. Breadboard
+7. Connecting Wires
+8. USB Cable
 
-Purpose:
-To monitor gas levels and provide an alert
-when the detected gas level crosses a
-predefined threshold.
+Software Requirements:
+1. Arduino IDE
+2. Arduino C/C++ Programming
+3. Serial Monitor
+
+Sensor Pin: A0
+Green LED: D8
+Red LED: D9
+
+Gas Threshold: 400
+Baud Rate: 9600
