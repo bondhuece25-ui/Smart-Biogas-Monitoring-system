@@ -61,3 +61,14 @@ the detected gas level exceeds the threshold.
 - LCD display
 - IoT-based monitoring
 - Real-time gas-level notifications
+## System Architecture
+
+```mermaid
+flowchart TD
+    A[Gas Sensor] --> B[Arduino UNO]
+    B --> C[Read Analog Value]
+    C --> D{Value > 400?}
+    D -->|Yes| E[Red LED ON]
+    D -->|No| F[Green LED ON]
+    E --> G[Warning in Serial Monitor]
+    F --> H[Normal Status in Serial Monitor]
