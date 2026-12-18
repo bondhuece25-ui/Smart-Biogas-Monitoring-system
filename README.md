@@ -72,6 +72,7 @@ flowchart TD
     D -->|No| F[Green LED ON]
     E --> G[Warning in Serial Monitor]
     F --> H[Normal Status in Serial Monitor]
+
 ## Installation and Usage
 
 1. Install Arduino IDE on your computer.
