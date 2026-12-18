@@ -24,3 +24,40 @@ the detected gas level exceeds the threshold.
 
 ### Complete Prototype
 ![Complete Prototype](1000003521.png)
+## Working Principle
+
+1. The gas sensor continuously monitors the surrounding gas concentration.
+2. The sensor sends an analog signal to Arduino UNO through pin A0.
+3. Arduino reads the sensor value using analogRead().
+4. The measured value is compared with a predefined threshold of 400.
+5. If the value exceeds the threshold:
+   - Red LED turns ON.
+   - Green LED turns OFF.
+   - Warning message is displayed in Serial Monitor.
+6. If the value is below the threshold:
+   - Green LED turns ON.
+   - Red LED turns OFF.
+   - Normal condition is displayed.
+
+## Circuit Connections
+
+| Component | Arduino Pin |
+|---|---|
+| Gas Sensor AO | A0 |
+| Green LED | D8 |
+| Red LED | D9 |
+| Sensor VCC | 5V |
+| Sensor GND | GND |
+
+## Software
+
+- Arduino IDE
+- Embedded C/C++
+- Serial Monitor (9600 baud)
+
+## Future Enhancements
+
+- Buzzer alert system
+- LCD display
+- IoT-based monitoring
+- Real-time gas-level notifications
