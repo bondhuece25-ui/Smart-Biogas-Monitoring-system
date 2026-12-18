@@ -72,3 +72,37 @@ flowchart TD
     D -->|No| F[Green LED ON]
     E --> G[Warning in Serial Monitor]
     F --> H[Normal Status in Serial Monitor]
+## Installation and Usage
+
+1. Install Arduino IDE on your computer.
+2. Connect Arduino UNO to the laptop using USB.
+3. Open biogas_monitor.ino in Arduino IDE.
+4. Select Arduino UNO from Tools > Board.
+5. Select the correct COM port.
+6. Verify and upload the program.
+7. Open Serial Monitor.
+8. Set baud rate to 9600.
+9. Observe the sensor readings and LED status.
+
+## Expected Output
+
+Normal Condition:
+- Green LED ON
+- Red LED OFF
+- Normal status displayed.
+
+High Sensor Reading:
+- Red LED ON
+- Green LED OFF
+- Warning displayed in Serial Monitor.
+
+## Project Limitations
+
+- The threshold value is configurable.
+- Sensor readings require calibration.
+- This prototype is for educational demonstration and is not a certified gas safety device.
+
+## Developed As
+
+Academic Engineering Project
+Smart Biogas Monitoring and Alert System
