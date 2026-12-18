@@ -72,7 +72,7 @@ flowchart TD
     D -->|No| F[Green LED ON]
     E --> G[Warning in Serial Monitor]
     F --> H[Normal Status in Serial Monitor]
-
+```
 ## Installation and Usage
 
 1. Install Arduino IDE on your computer.
@@ -84,6 +84,7 @@ flowchart TD
 7. Open Serial Monitor.
 8. Set baud rate to 9600.
 9. Observe the sensor readings and LED status.
+    
 
 ## Expected Output
 
